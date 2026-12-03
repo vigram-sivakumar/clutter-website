@@ -2,11 +2,15 @@
 
 Status: exploratory; no final visual identity approved.
 
-- Craft: expressive, legible storytelling and product presentation.
-- Arc: memorable personality, playful visual rhythm and confident voice.
-- Notion: approachable explanations, human warmth and clear hierarchy.
-- Things: thoughtful native product presentation, detail and restraint.
+## Approved references
+Craft, Arc, Notion and Things. [Reference audit](references/README.md), [synthesis](references/synthesis.md).
 
-Aim for a distinct, welcoming website with strong art direction, clear communication and exceptional execution. Show real workflows. Avoid generic gradient SaaS templates, indiscriminate card grids, gratuitous animation and invented social proof. Do not imitate distinctive brand assets or layouts.
+## Proposed principles
+Aim for a distinct, welcoming website with strong art direction, clear communication and exceptional execution. Show real workflows. Things informs product fidelity and restraint; Craft informs atmosphere; historical Arc informs distinctive brand rhythm; earlier Notion informs comprehension and approachability. Do not imitate distinctive brand assets or layouts. Avoid generic gradient SaaS templates, indiscriminate card grids, gratuitous animation and invented social proof.
 
-Open decisions: audience, positioning, tagline, typography, palette, illustrations, motion, information architecture, technology, hosting and distribution. Record alternatives and approval before treating decisions as settled.
+## Proposals for review
+- [Three creative directions](docs/creative-directions.md). Recommended starting concept: Clear the desk, subject to prototype review and approval.
+- [Homepage narrative and information architecture](docs/homepage-narrative.md).
+
+## Open decisions
+Audience, positioning, tagline, typography, palette, illustration, motion, final navigation, technology, hosting and distribution. Record alternatives and approval before treating decisions as settled. No implementation or deployment implied by this research.
