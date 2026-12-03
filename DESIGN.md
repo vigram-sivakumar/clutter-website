@@ -14,3 +14,6 @@ Aim for a distinct, welcoming website with strong art direction, clear communica
 
 ## Open decisions
 Audience, positioning, tagline, typography, palette, illustration, motion, final navigation, technology, hosting and distribution. Record alternatives and approval before treating decisions as settled. No implementation or deployment implied by this research.
+
+## Brand exploration (2026-12-03)
+User requested branding like Arc or Dia. They are the primary brand references; Craft, Notion and Things remain secondary product-presentation references. See [Dia audit](references/dia/audit.md) and [brand exploration](brand/README.md). Preserve the existing Clutter app icon; exploratory web wordmark, palette and typography are not yet approved. Recommended expression: Open space. No production decisions or deployment.

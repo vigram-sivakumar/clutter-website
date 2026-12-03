@@ -9,3 +9,5 @@ Research date: 2026-12-03. The following are independent original design analyse
 - [Synthesis](synthesis.md) — cross-reference findings and implications for Clutter.
 
 Method: current official pages were examined through retrieved page content; public gallery captures and descriptions supplement visual evidence. Capture dates are noted where available. No live browser viewport, DOM/CSS measurements, interactive motion playback, keyboard testing, network profiling or Lighthouse runs were performed. Visual observations are qualitative; mobile behaviour and exact tokens remain unverified. Follow up with rendered inspection when implementing. Do not turn reference brand colours, logos, illustrations, copy or layout into Clutter assets.
+
+- [Dia](dia/audit.md) — primary identity reference alongside historical Arc; added 2026-12-03.

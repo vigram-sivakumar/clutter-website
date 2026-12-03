@@ -1,0 +1,82 @@
+[
+  {
+    "direction": "open-space",
+    "role": "body",
+    "fg": "#242525",
+    "bg": "#FAF9F6",
+    "ratio": 14.6,
+    "aaNormal": true
+  },
+  {
+    "direction": "open-space",
+    "role": "secondary",
+    "fg": "#575858",
+    "bg": "#FAF9F6",
+    "ratio": 6.78,
+    "aaNormal": true
+  },
+  {
+    "direction": "open-space",
+    "role": "field",
+    "fg": "#242525",
+    "bg": "#DAD4FF",
+    "ratio": 10.86,
+    "aaNormal": true
+  },
+  {
+    "direction": "open-space",
+    "role": "button",
+    "fg": "#FFFFFF",
+    "bg": "#4930B4",
+    "ratio": 8.88,
+    "aaNormal": true
+  },
+  {
+    "direction": "open-space",
+    "role": "highlight",
+    "fg": "#242525",
+    "bg": "#E8F4A0",
+    "ratio": 13.09,
+    "aaNormal": true
+  },
+  {
+    "direction": "daybreak",
+    "role": "body",
+    "fg": "#242525",
+    "bg": "#FAF9F6",
+    "ratio": 14.6,
+    "aaNormal": true
+  },
+  {
+    "direction": "daybreak",
+    "role": "secondary",
+    "fg": "#575858",
+    "bg": "#FAF9F6",
+    "ratio": 6.78,
+    "aaNormal": true
+  },
+  {
+    "direction": "daybreak",
+    "role": "field",
+    "fg": "#242525",
+    "bg": "#F6C8AC",
+    "ratio": 10.08,
+    "aaNormal": true
+  },
+  {
+    "direction": "daybreak",
+    "role": "button",
+    "fg": "#FFFFFF",
+    "bg": "#8C3827",
+    "ratio": 7.75,
+    "aaNormal": true
+  },
+  {
+    "direction": "daybreak",
+    "role": "highlight",
+    "fg": "#242525",
+    "bg": "#DCE9C9",
+    "ratio": 12.11,
+    "aaNormal": true
+  }
+]
